@@ -1,0 +1,100 @@
+/* grid c7 */
+.grid-c7-content {
+  margin-top: -42px;
+  margin-bottom: -128px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px 40px; /* added padding for spacing */
+  color: #fff;
+  position: relative;
+}
+
+/* Progress bar container */
+.grid-c7-content .progress-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-left: -46px;
+  width: 210px;
+  height: 210px;
+}
+
+/* Percent wrapper */
+.progress-bar .percent {
+  position: relative;
+  z-index: 2;
+}
+
+/* SVG styling */
+.progress-bar svg {
+  width: 210px;
+  height: 210px;
+  position: relative;
+  transform: rotate(-90deg); /* rotate to start progress at top */
+}
+
+/* Background circle */
+.progress-bar svg circle {
+  fill: none;
+  stroke: var(--clr-jet);
+  stroke-width: 20;
+  stroke-linecap: round;
+}
+
+/* Foreground progress circle */
+.progress-bar svg circle:last-of-type {
+  stroke-dasharray: 625;
+  stroke-dashoffset: calc(625 - (625 * var(--percent)) / 168);
+  stroke: var(--clr-pumpkin);
+  stroke-width: 20;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s ease;
+}
+
+/* Number in center */
+.progress-bar .number {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+}
+
+.progress-bar .number h3 {
+  font-weight: 500;
+  font-size: 20px;
+  margin: 0;
+}
+
+.progress-bar .number h3 span {
+  font-size: 14px;
+  display: block;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+/* Data list */
+.grid-c7-content .data-list {
+  margin-left: -20px;
+  padding-left: 40px;
+  border-left: 2px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  flex: 1;
+}
+
+.grid-c7-content .data-item {
+  margin-bottom: 20px;
+}
+
+.grid-c7-content .data-item-value {
+  margin-top: 8px;
+  display: block;
+  font-weight: 600;
+  font-size: 18px;
+  color: #ffd580;
+}
