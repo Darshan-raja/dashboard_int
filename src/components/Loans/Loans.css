@@ -1,13 +1,13 @@
 /* grid c7 */
 .grid-c7-content {
-  margin-top: -42px;
-  margin-bottom: -128px;
+  margin-top: -9px;
+  margin-bottom: -1408px;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  border-radius: 16px;
+  border-radius: 20px;
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  padding: 20px 40px; /* added padding for spacing */
+  padding: 20px 40px 15px; /* added padding for spacing */
   color: #fff;
   position: relative;
 }
@@ -20,7 +20,7 @@
   position: relative;
   margin-left: -46px;
   width: 210px;
-  height: 210px;
+  height: 200px;
 }
 
 /* Percent wrapper */
@@ -34,26 +34,12 @@
   width: 210px;
   height: 210px;
   position: relative;
-  transform: rotate(-90deg); /* rotate to start progress at top */
-}
-
-/* Background circle */
-.progress-bar svg circle {
-  fill: none;
-  stroke: var(--clr-jet);
-  stroke-width: 20;
-  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
 }
 
 /* Foreground progress circle */
-.progress-bar svg circle:last-of-type {
-  stroke-dasharray: 625;
-  stroke-dashoffset: calc(625 - (625 * var(--percent)) / 168);
-  stroke: var(--clr-pumpkin);
-  stroke-width: 20;
-  stroke-linecap: round;
-  transition: stroke-dashoffset 1s ease;
-}
+
 
 /* Number in center */
 .progress-bar .number {
